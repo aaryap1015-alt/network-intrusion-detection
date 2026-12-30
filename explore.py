@@ -1,0 +1,13 @@
+import pandas as pd
+train = pd.read_csv("data/train.csv")
+test = pd.read_csv("data/test.csv")
+print("Train shape:", train.shape)
+print("Test shape:", test.shape)
+print()
+print("Train label counts (0=Normal, 1=Attack):")
+print(train["label"].value_counts())
+print()
+print("Train attack types:")
+print(train["attack_cat"].value_counts())
+print()
+print("Columns:", len(train.columns))
